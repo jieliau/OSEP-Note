@@ -1,0 +1,53 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: OSEP Notes
+  structure:
+    - type: space
+      key: space-1
+      title: OSEP Notes - Windows
+      path: osep-notes-windows
+      default: true
+      content:
+        directory: ./osep-notes-windows
+    - type: space
+      key: space-2
+      title: OSEP Notes - AD
+      path: osep-notes-ad
+      draft: true
+      content:
+        directory: ./osep-notes-ad
+    - type: space
+      key: space-3
+      title: OSEP Notes - MSSQL
+      path: osep-notes-mssql
+      draft: true
+      content:
+        directory: ./osep-notes-mssql
+    - type: space
+      key: space-4
+      title: OSEP Notes - Linux
+      path: osep-notes-linux
+      draft: true
+      content:
+        directory: ./osep-notes-linux
+    - type: space
+      key: space-5
+      title: OSEP Notes - Networking
+      path: osep-notes-networking
+      draft: true
+      content:
+        directory: ./osep-notes-networking
+    - type: space
+      key: space-6
+      title: OSEP Notes - DevOps
+      path: osep-notes-devops
+      draft: true
+      content:
+        directory: ./osep-notes-devops
+    - type: space
+      key: space-7
+      title: OSEP Notes - Memos
+      path: osep-notes-memos
+      draft: true
+      content:
+        directory: ./osep-notes-memos
